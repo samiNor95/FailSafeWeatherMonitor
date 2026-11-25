@@ -1,0 +1,29 @@
+
+# Visual Studio
+.vs/
+.vscode/
+*.user
+*.suo
+
+# Build files
+bin/
+obj/
+**/bin/
+**/obj/
+
+# Local configuration
+appsettings.json
+appsettings.*.json
+!appsettings.example.json
+
+# Logs
+*.log
+TestResults/
+
+# Secrets
+.env
+.env.*
+secrets.json
+
+# Generated migration script
+azure_migration.sql
